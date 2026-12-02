@@ -1,0 +1,10 @@
+# Math & Optimization
+numpy==1.26.4
+numba>=0.59.0
+
+# Hardware Communication
+ur_rtde>=1.5.7
+
+# GUI & Visualization
+pyqtgraph>=0.13.3
+PyQt5>=5.15.0  # Or PyQt6 depending on your exact local setup
